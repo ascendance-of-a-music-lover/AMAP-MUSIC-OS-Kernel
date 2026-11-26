@@ -37,6 +37,18 @@ All four tracks are transcribed in standard **ABC Notation (`.abc`)** at concert
 
 ---
 
+## 🌿 Microcosm: 5-Day Sensory Alignment Guides (Markdown Documentation)
+
+Complementing the 4 musical movements above, this repository includes a 5-part reflective text series designed to gently align everyday sensory awareness within the *Aisa Iera Rhesis* framework:
+
+* [**`05_Microcosm_5_Days_SensesI.md`**](./05_Microcosm_5_Days_SensesI.md) — Day I: Sensory Reflection & Mindful Observation (Part I)
+* [**`06_Microcosm_5_Days_SensesII.md`**](./06_Microcosm_5_Days_SensesII.md) — Day II: Sensory Reflection & Mindful Observation (Part II)
+* [**`07_Microcosm_5_Days_SensesIII.md`**](./07_Microcosm_5_Days_SensesIII.md) — Day III: Sensory Reflection & Mindful Observation (Part III)
+* [**`08_Microcosm_5_Days_SensesIV.md`**](./08_Microcosm_5_Days_SensesIV.md) — Day IV: Sensory Reflection & Mindful Observation (Part IV)
+* [**`09_Microcosm_5_Days_SensesV.md`**](./09_Microcosm_5_Days_SensesV.md) — Day V: Sensory Integration & Core Readiness (Part V)
+
+---
+
 ## 🌐 Ecosystem & Official Links
 
 * 🍎 **Stream All Commercial Master Releases (Apple Music / Spotify / YouTube Music):**  
