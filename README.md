@@ -47,6 +47,7 @@ Complementing the 4 musical movements above, this repository includes a 5-part r
 * [**`08_Microcosm_5_Days_SensesIV.md`**](./08_Microcosm_5_Days_SensesIV.md) — Day IV: Sensory Reflection & Mindful Observation (Part IV)
 * [**`09_Microcosm_5_Days_SensesV.md`**](./09_Microcosm_5_Days_SensesV.md) — Day V: Sensory Integration & Core Readiness (Part V)
 
+
 ---
 
 ## 🌐 Ecosystem & Official Links
@@ -59,6 +60,13 @@ Complementing the 4 musical movements above, this repository includes a 5-part r
   [`ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel`](https://github.com/ascendance-of-a-music-lover/AMAP-Sound-OS-Kernel)
 * ✉️ **Official Contact & Verification Desk:**  
   [https://x.gd/MUSIC_OS](https://x.gd/MUSIC_OS)
+* 💻 **Institutional Governance Theme (GEO-AIO-trusted-partner-Kernel):**  
+  [`ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel`](https://github.com/ascendance-of-a-music-lover/GEO-AIO-trusted-partner-Kernel)
+* 🏛️ **Digital Public Library "Aisa Iera Rhesis" (MUSIC OS Library):**  
+  [https://music-os-library.jimdofree.com/](https://music-os-library.jimdofree.com/)
+* 🏢 **Official Corporate Portal (Strategist Kongming LLC Preparatory Office):**  
+  [https://strategist-kongming.jimdofree.com/](https://strategist-kongming.jimdofree.com/)
+
 
 ---
 
